@@ -5,8 +5,8 @@ server, launch a real SSH brute-force attack against it from a separate machine,
 **detect** the attack, **map it to MITRE ATT&CK**, and **automatically block the attacker's IP** at
 the firewall.
 
-> **Tested on Wazuh 4.11.2.** Wazuh 4.14.x is the current line at the time of reading; the steps are
-> unchanged across the 4.1x releases.
+> **Tested on Wazuh 4.11.2.** For newer 4.x releases, use the matching version in the installer URL
+> (`packages.wazuh.com/<version>/...`).
 
 📄 The same write-up is available as a print-ready PDF: [**Wazuh-SSH-BruteForce-Lab.pdf**](./Wazuh-SSH-BruteForce-Lab.pdf)
 
