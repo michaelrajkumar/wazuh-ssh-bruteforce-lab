@@ -1,0 +1,5 @@
+*.tar
+wazuh-install-files*
+.DS_Store
+*.key
+.env
