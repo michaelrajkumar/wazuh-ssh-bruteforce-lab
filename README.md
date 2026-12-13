@@ -1,6 +1,6 @@
 # Wazuh SIEM Lab — Detecting & Blocking an SSH Brute-Force Attack
 
-A complete, self-contained security exercise: stand up a [Wazuh](https://wazuh.com) all-in-one
+A complete, self-contained security exercise: set up a [Wazuh](https://wazuh.com) all-in-one
 server, launch a real SSH brute-force attack against it from a separate machine, and watch Wazuh
 **detect** the attack, **map it to MITRE ATT&CK**, and **automatically block the attacker's IP** at
 the firewall.
