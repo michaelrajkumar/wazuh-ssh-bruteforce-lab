@@ -216,5 +216,3 @@ done
 
 ---
 
-*Built as a hands-on security lab. Wazuh 4.11.2 all-in-one on Ubuntu 24.04. The target VM was
-disposable and has been destroyed; all IPs and credentials in the screenshots are anonymized.*
